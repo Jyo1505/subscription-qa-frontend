@@ -1,3 +1,4 @@
+const API = "https://subscription-qa-system.onrender.com/api";
 if (!localStorage.getItem("token")) {
   window.location = "index.html";
 }

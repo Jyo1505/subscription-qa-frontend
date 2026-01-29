@@ -1,3 +1,4 @@
+const API = "https://subscription-qa-system.onrender.com/api";
 const plan = localStorage.getItem("selectedPlan");
 
 document.getElementById("planText").innerText =
